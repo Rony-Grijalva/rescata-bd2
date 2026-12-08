@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESCATA · banco de alimentos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top"><div class="in"><span class="brand">RESCATA</span>
+<div class="roles" role="group" aria-label="Rol"><button type="button" data-role="admin">Administrador</button><button type="button" data-role="org">Organización</button><button type="button" data-role="don">Donante</button></div>
+<select class="who" id="who" aria-label="Cuenta"></select><span class="sp"></span>
+<button class="btn alt sm" id="btrace" type="button" aria-pressed="true">Detrás de escena</button><button class="btn alt sm" id="breset" type="button">Restablecer datos</button></div></header>
+<div class="shell" id="shell"><nav id="nav" aria-label="Secciones"></nav><main id="main"></main><aside id="trace" aria-label="Detrás de escena"></aside></div>
+<div id="modal" hidden></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body>
+</html>

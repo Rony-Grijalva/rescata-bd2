@@ -1,0 +1,112 @@
+{
+ "rn": [
+  {
+   "id": "RN-01",
+   "texto": "El email del donante debe tener formato válido.",
+   "tipo": "CHECK",
+   "codigo": null
+  },
+  {
+   "id": "RN-02",
+   "texto": "El email de la persona de recojo debe tener formato válido.",
+   "tipo": "CHECK",
+   "codigo": null
+  },
+  {
+   "id": "RN-03",
+   "texto": "La serie del comprobante tiene 4 caracteres alfanuméricos (formato SUNAT).",
+   "tipo": "CHECK",
+   "codigo": null
+  },
+  {
+   "id": "RN-04",
+   "texto": "El número de documento debe corresponder a su tipo (DNI = 8 dígitos, CE = 9 dígitos, PASAPORTE = 6-12 alfanuméricos).",
+   "tipo": "Trigger",
+   "codigo": -20004
+  },
+  {
+   "id": "RN-05",
+   "texto": "Solo un donante ACTIVO puede publicar una donación.",
+   "tipo": "Trigger",
+   "codigo": -20005
+  },
+  {
+   "id": "RN-06",
+   "texto": "No se puede ofrecer un alimento ya vencido.",
+   "tipo": "Trigger",
+   "codigo": -20006
+  },
+  {
+   "id": "RN-07",
+   "texto": "Solo una organización ACTIVA puede solicitar donaciones.",
+   "tipo": "Trigger",
+   "codigo": -20007
+  },
+  {
+   "id": "RN-08",
+   "texto": "No se puede asignar un lote que ya venció.",
+   "tipo": "Trigger",
+   "codigo": -20008
+  },
+  {
+   "id": "RN-09",
+   "texto": "Solo se puede asignar de una oferta en estado PUBLICADA.",
+   "tipo": "Trigger",
+   "codigo": -20009
+  },
+  {
+   "id": "RN-10",
+   "texto": "Un alimento que requiere refrigeración solo puede asignarse a una organización que tenga refrigeración.",
+   "tipo": "Trigger",
+   "codigo": -20010
+  },
+  {
+   "id": "RN-11",
+   "texto": "La suma asignada de un lote (sin contar donaciones ANULADAS) no puede superar la cantidad ofrecida. Trigger compuesto: evita el error de tabla mutante (ORA-04091) y bloquea el lote ofrecido para que dos asignaciones simultáneas no reserven el mismo saldo.",
+   "tipo": "Trigger compuesto",
+   "codigo": -20011
+  },
+  {
+   "id": "RN-12",
+   "texto": "La persona responsable del recojo debe pertenecer a la misma organización que hizo la solicitud.",
+   "tipo": "Trigger",
+   "codigo": -20012
+  },
+  {
+   "id": "RN-13",
+   "texto": "El vehículo debe ser de la organización solicitante o del banco de alimentos (vehiculo.id_organizacion NULL).",
+   "tipo": "Trigger",
+   "codigo": -20013
+  },
+  {
+   "id": "RN-14",
+   "texto": "El peso estimado de la donación no puede superar la capacidad del vehículo. El peso se prorratea: cantidad asignada / cantidad ofrecida * peso_total_kg. Exige que todos los lotes tengan peso registrado.",
+   "tipo": "Trigger",
+   "codigo": -20014
+  },
+  {
+   "id": "RN-15",
+   "texto": "La fecha programada del despacho no puede ser posterior al vencimiento más próximo de los alimentos que transporta.",
+   "tipo": "Trigger",
+   "codigo": -20015
+  },
+  {
+   "id": "RN-16",
+   "texto": "Solo se emite comprobante de una donación ENTREGADA.",
+   "tipo": "Trigger",
+   "codigo": -20016
+  },
+  {
+   "id": "RN-17",
+   "texto": "El monto del comprobante se calcula automáticamente (cantidad asignada x costo unitario); el usuario no lo digita.",
+   "tipo": "Trigger",
+   "codigo": null
+  },
+  {
+   "id": "RN-18",
+   "texto": "Todo cambio de estado de una donación parcial queda registrado con fecha y usuario.",
+   "tipo": "Trigger",
+   "codigo": null
+  }
+ ]
+}
